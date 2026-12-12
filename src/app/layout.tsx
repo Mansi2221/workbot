@@ -17,8 +17,18 @@ export const metadata: Metadata = {
     default: "WorkBot",
     template: "%s | WorkBot",
   },
-  description: "Your AI-powered workspace assistant.",
+  description:
+    "AI-powered workspace assistant. Automate tasks, track projects, and ship faster.",
+  metadataBase: new URL("https://workbot.vercel.app"),
+  keywords: ["AI", "workspace", "assistant", "automation", "project management"],
+  authors: [{ name: "Mansi Patil", url: "https://github.com/Mansi2221" }],
   icons: { icon: "/favicon.svg" },
+  openGraph: {
+    title: "WorkBot",
+    description:
+      "AI-powered workspace assistant. Automate tasks, track projects, and ship faster.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
