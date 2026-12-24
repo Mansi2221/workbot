@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import Link from "next/link";
 import { buttonVariants } from "@/components/ui/button";
 
 export default function Error({
@@ -30,9 +31,9 @@ export default function Error({
         <button onClick={reset} className={buttonVariants()}>
           Try Again
         </button>
-        <a href="/" className={buttonVariants({ variant: "outline" })}>
+        <Link href="/" className={buttonVariants({ variant: "outline" })}>
           Home
-        </a>
+        </Link>
       </div>
     </div>
   );
