@@ -1,4 +1,6 @@
-const relativeFormatter = new Intl.RelativeTimeFormat("en", { numeric: "auto" });
+const relativeFormatter = new Intl.RelativeTimeFormat("en", {
+  numeric: "auto",
+});
 
 const DIVISIONS: { amount: number; name: Intl.RelativeTimeFormatUnit }[] = [
   { amount: 60, name: "seconds" },

@@ -14,7 +14,7 @@ interface LogEntry {
 function createEntry(
   level: LogLevel,
   message: string,
-  meta?: Record<string, unknown>,
+  meta?: Record<string, unknown>
 ): LogEntry {
   return {
     level,

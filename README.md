@@ -25,14 +25,14 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Scripts
 
-| Command | Description |
-|---------|-------------|
-| `pnpm dev` | Start dev server |
-| `pnpm build` | Production build |
-| `pnpm lint` | ESLint (zero warnings) |
-| `pnpm format:check` | Prettier check |
-| `pnpm typecheck` | TypeScript check |
-| `pnpm check` | Run all checks + build |
+| Command             | Description            |
+| ------------------- | ---------------------- |
+| `pnpm dev`          | Start dev server       |
+| `pnpm build`        | Production build       |
+| `pnpm lint`         | ESLint (zero warnings) |
+| `pnpm format:check` | Prettier check         |
+| `pnpm typecheck`    | TypeScript check       |
+| `pnpm check`        | Run all checks + build |
 
 ## Project Structure
 
