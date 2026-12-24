@@ -2,7 +2,7 @@ export class FetchError extends Error {
   constructor(
     message: string,
     public status: number,
-    public info?: unknown,
+    public info?: unknown
   ) {
     super(message);
     this.name = "FetchError";
