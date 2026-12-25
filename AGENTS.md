@@ -15,7 +15,8 @@ A web application built with Next.js, TypeScript, Tailwind CSS and shadcn/ui.
 ## Commands
 
 - `pnpm dev` — start the dev server
-- `pnpm check` — run lint, format check, typecheck and build (CI runs this)
+- `pnpm check` — run lint, format check, typecheck, tests and build (CI runs this)
+- `pnpm test` — run Vitest test suite
 - `pnpm lint` — ESLint with zero warnings allowed
 - `pnpm format:check` — Prettier check
 
@@ -27,3 +28,20 @@ A web application built with Next.js, TypeScript, Tailwind CSS and shadcn/ui.
 - **shadcn/ui** components live in `src/components/ui/`. App components go in `src/components/`.
 - Keep pull requests small: one feature, one PR.
 - Every PR must pass `pnpm check` before merge.
+
+## Skills
+
+- `/component <Name>` — scaffold a React component with a test file
+- `/api-route <name> [methods]` — scaffold a Next.js API route with Zod validation and tests
+- `/pre-deploy` — run pre-deployment checks and report pass/fail
+- `/pr-review [PR#]` — run 3 parallel reviewer subagents (bug-hunter, performance, security)
+
+## Subagents
+
+- **bug-hunter** — reviews for logic errors, edge cases, unhandled null/undefined
+- **performance-reviewer** — reviews for N+1 queries, re-renders, bundle size
+- **security-reviewer** — reviews for injection, auth gaps, secrets exposure
+
+## Hooks
+
+- **PostToolUse (Edit|Write)** — runs Prettier on every file Claude edits
