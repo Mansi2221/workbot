@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "command": "cat <<< \"$TOOL_INPUT\" | jq -r '.file_path // empty' | xargs -I {} npx prettier --write {} 2>/dev/null || true"
+      }
+    ]
+  }
+}
