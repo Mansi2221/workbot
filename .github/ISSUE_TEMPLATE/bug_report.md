@@ -10,8 +10,8 @@ labels: bug
 
 ## Steps to Reproduce
 
-1. 
-2. 
+1.
+2.
 
 ## Expected Behavior
 
@@ -19,6 +19,6 @@ labels: bug
 
 ## Environment
 
-- OS: 
-- Node: 
-- Browser: 
+- OS:
+- Node:
+- Browser:

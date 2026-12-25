@@ -20,7 +20,13 @@ export const metadata: Metadata = {
   description:
     "AI-powered workspace assistant. Automate tasks, track projects, and ship faster.",
   metadataBase: new URL("https://workbot.vercel.app"),
-  keywords: ["AI", "workspace", "assistant", "automation", "project management"],
+  keywords: [
+    "AI",
+    "workspace",
+    "assistant",
+    "automation",
+    "project management",
+  ],
   authors: [{ name: "Mansi Patil", url: "https://github.com/Mansi2221" }],
   icons: { icon: "/favicon.svg" },
   openGraph: {
