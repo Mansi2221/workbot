@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if echo \"$TOOL_INPUT\" | grep -q 'git commit'; then cd /Users/mansi/Desktop/Github/workbot && pnpm format:check; fi"
+          }
+        ]
+      }
+    ]
+  }
+}
